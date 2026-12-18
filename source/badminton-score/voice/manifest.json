@@ -1,0 +1,267 @@
+{
+ "n0": {
+  "text": "零",
+  "file": "clips/n0.m4a",
+  "bytes": 5798
+ },
+ "n1": {
+  "text": "一",
+  "file": "clips/n1.m4a",
+  "bytes": 5594
+ },
+ "n2": {
+  "text": "二",
+  "file": "clips/n2.m4a",
+  "bytes": 6023
+ },
+ "n3": {
+  "text": "三",
+  "file": "clips/n3.m4a",
+  "bytes": 6273
+ },
+ "n4": {
+  "text": "四",
+  "file": "clips/n4.m4a",
+  "bytes": 6026
+ },
+ "n5": {
+  "text": "五",
+  "file": "clips/n5.m4a",
+  "bytes": 5392
+ },
+ "n6": {
+  "text": "六",
+  "file": "clips/n6.m4a",
+  "bytes": 5881
+ },
+ "n7": {
+  "text": "七",
+  "file": "clips/n7.m4a",
+  "bytes": 6257
+ },
+ "n8": {
+  "text": "八",
+  "file": "clips/n8.m4a",
+  "bytes": 5378
+ },
+ "n9": {
+  "text": "九",
+  "file": "clips/n9.m4a",
+  "bytes": 6166
+ },
+ "n10": {
+  "text": "十",
+  "file": "clips/n10.m4a",
+  "bytes": 5884
+ },
+ "n11": {
+  "text": "十一",
+  "file": "clips/n11.m4a",
+  "bytes": 6366
+ },
+ "n12": {
+  "text": "十二",
+  "file": "clips/n12.m4a",
+  "bytes": 6186
+ },
+ "n13": {
+  "text": "十三",
+  "file": "clips/n13.m4a",
+  "bytes": 6658
+ },
+ "n14": {
+  "text": "十四",
+  "file": "clips/n14.m4a",
+  "bytes": 6546
+ },
+ "n15": {
+  "text": "十五",
+  "file": "clips/n15.m4a",
+  "bytes": 6304
+ },
+ "n16": {
+  "text": "十六",
+  "file": "clips/n16.m4a",
+  "bytes": 6286
+ },
+ "n17": {
+  "text": "十七",
+  "file": "clips/n17.m4a",
+  "bytes": 6700
+ },
+ "n18": {
+  "text": "十八",
+  "file": "clips/n18.m4a",
+  "bytes": 6447
+ },
+ "n19": {
+  "text": "十九",
+  "file": "clips/n19.m4a",
+  "bytes": 6598
+ },
+ "n20": {
+  "text": "二十",
+  "file": "clips/n20.m4a",
+  "bytes": 6436
+ },
+ "n21": {
+  "text": "二十一",
+  "file": "clips/n21.m4a",
+  "bytes": 6573
+ },
+ "n22": {
+  "text": "二十二",
+  "file": "clips/n22.m4a",
+  "bytes": 6332
+ },
+ "n23": {
+  "text": "二十三",
+  "file": "clips/n23.m4a",
+  "bytes": 6791
+ },
+ "n24": {
+  "text": "二十四",
+  "file": "clips/n24.m4a",
+  "bytes": 6631
+ },
+ "n25": {
+  "text": "二十五",
+  "file": "clips/n25.m4a",
+  "bytes": 6398
+ },
+ "n26": {
+  "text": "二十六",
+  "file": "clips/n26.m4a",
+  "bytes": 6533
+ },
+ "n27": {
+  "text": "二十七",
+  "file": "clips/n27.m4a",
+  "bytes": 6797
+ },
+ "n28": {
+  "text": "二十八",
+  "file": "clips/n28.m4a",
+  "bytes": 6585
+ },
+ "n29": {
+  "text": "二十九",
+  "file": "clips/n29.m4a",
+  "bytes": 6777
+ },
+ "n30": {
+  "text": "三十",
+  "file": "clips/n30.m4a",
+  "bytes": 7103
+ },
+ "n31": {
+  "text": "三十一",
+  "file": "clips/n31.m4a",
+  "bytes": 7416
+ },
+ "n60": {
+  "text": "六十",
+  "file": "clips/n60.m4a",
+  "bytes": 6493
+ },
+ "n90": {
+  "text": "九十",
+  "file": "clips/n90.m4a",
+  "bytes": 7023
+ },
+ "n120": {
+  "text": "一百二十",
+  "file": "clips/n120.m4a",
+  "bytes": 7927
+ },
+ "bi": {
+  "text": "比",
+  "file": "clips/bi.m4a",
+  "bytes": 5924
+ },
+ "ping": {
+  "text": "平",
+  "file": "clips/ping.m4a",
+  "bytes": 5833
+ },
+ "judian": {
+  "text": "局点",
+  "file": "clips/judian.m4a",
+  "bytes": 6772
+ },
+ "sfjd": {
+  "text": "双方局点",
+  "file": "clips/sfjd.m4a",
+  "bytes": 8439
+ },
+ "juzhong": {
+  "text": "局中休息",
+  "file": "clips/juzhong.m4a",
+  "bytes": 7935
+ },
+ "jujian": {
+  "text": "局间休息",
+  "file": "clips/jujian.m4a",
+  "bytes": 8074
+ },
+ "xiuxi": {
+  "text": "休息",
+  "file": "clips/xiuxi.m4a",
+  "bytes": 6504
+ },
+ "haisheng": {
+  "text": "还剩",
+  "file": "clips/haisheng.m4a",
+  "bytes": 6773
+ },
+ "miao": {
+  "text": "秒",
+  "file": "clips/miao.m4a",
+  "bytes": 6257
+ },
+ "shijian": {
+  "text": "休息时间到",
+  "file": "clips/shijian.m4a",
+  "bytes": 8855
+ },
+ "jixu": {
+  "text": "继续比赛",
+  "file": "clips/jixu.m4a",
+  "bytes": 7891
+ },
+ "di": {
+  "text": "第",
+  "file": "clips/di.m4a",
+  "bytes": 5323
+ },
+ "ju": {
+  "text": "局",
+  "file": "clips/ju.m4a",
+  "bytes": 6058
+ },
+ "jieshu": {
+  "text": "结束",
+  "file": "clips/jieshu.m4a",
+  "bytes": 6558
+ },
+ "huo": {
+  "text": "获胜",
+  "file": "clips/huo.m4a",
+  "bytes": 6886
+ },
+ "bisai": {
+  "text": "比赛结束",
+  "file": "clips/bisai.m4a",
+  "bytes": 7825
+ },
+ "teamA": {
+  "text": "A队",
+  "file": "clips/teamA.m4a",
+  "bytes": 6832
+ },
+ "teamB": {
+  "text": "B队",
+  "file": "clips/teamB.m4a",
+  "bytes": 7096
+ }
+}

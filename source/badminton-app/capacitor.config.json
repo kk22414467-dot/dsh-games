@@ -1,0 +1,19 @@
+{
+  "appId": "com.dsh.badmintonscore",
+  "appName": "羽毛球计分",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#041812"
+  },
+  "ios": {
+    "backgroundColor": "#041812"
+  },
+  "plugins": {
+    "SystemBars": {
+      "style": "DARK"
+    }
+  }
+}

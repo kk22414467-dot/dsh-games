@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "assets": {
+    "background": {
+      "slot": "background",
+      "file": "assets/background.svg",
+      "source": "edited",
+      "appliedAt": "2026-12-15T12:04:04.906Z",
+      "license": "Changed inside this project (by hand or by the agent) after it was recorded; its terms follow the project and whatever it was based on.",
+      "sha256": "cd2523bb5492a2c4f02c1847570b942e18d8e9d94a9b6b178d080f0414770deb",
+      "basedOn": {
+        "source": "edited",
+        "file": "assets/background.svg",
+        "license": "Changed inside this project (by hand or by the agent) after it was recorded; its terms follow the project and whatever it was based on."
+      }
+    }
+  }
+}

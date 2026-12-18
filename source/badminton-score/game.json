@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "template": "collector",
+  "title": "羽毛球计分",
+  "slots": {
+    "background": {
+      "file": "assets/background.svg",
+      "label": "背景",
+      "size": [
+        390,
+        844
+      ],
+      "transparent": false
+    }
+  },
+  "rules": {
+    "duration": 60,
+    "hearts": 3,
+    "heroSpeed": 320,
+    "enemySpeed": 120,
+    "enemySpeedGrowth": 3,
+    "enemySpawnEvery": 4,
+    "maxEnemies": 8,
+    "maxPickups": 5,
+    "heroSize": 76,
+    "enemySize": 68,
+    "pickupSize": 44,
+    "shield": {
+      "enabled": false,
+      "every": 3,
+      "seconds": 4
+    }
+  },
+  "style": "flat minimal badminton scoreboard, dark court green with amber and sky-blue accents"
+}
