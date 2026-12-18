@@ -74,8 +74,12 @@ games.json                 站点游戏清单
 
 - 安卓包是 debug 签名；iOS 未编译；微信小游戏用的是 `touristappid`，正式发布需要换自己的 AppID。
 - 31 分制不是 BWF 官方赛制（见上）。
-- 没有附开源许可证（LICENSE）。默认保留所有权利；授权方式由作者决定。
+- 许可证：[MIT License](./LICENSE) © 2026 kk22414467-dot。
 
 ---
+
+## 许可证
+
+本项目采用 [MIT License](./LICENSE) 开源：可以自由使用、修改、分发和商用，保留版权与许可声明即可。
 
 更新记录见 [CHANGELOG.md](./CHANGELOG.md)。
