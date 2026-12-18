@@ -1,0 +1,15 @@
+{
+  "tool": "dsh-game-studio",
+  "version": 1,
+  "games": {
+    "badminton-score": {
+      "title": "羽毛球计分",
+      "source": "a5ac8bb38b35ba0f",
+      "publishedAt": "2026-12-18T13:29:21.000Z",
+      "buildId": "2a6286fa1c4f",
+      "orientation": "portrait",
+      "cover": "badminton-score/cover.jpg"
+    }
+  },
+  "wall": null
+} 

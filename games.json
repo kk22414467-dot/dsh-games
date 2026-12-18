@@ -1,0 +1,18 @@
+{
+  "format": "dsh-games-feed",
+  "version": 1,
+  "name": "kk22414467-dot 的小游戏",
+  "author": "kk22414467-dot",
+  "updatedAt": "2026-12-18T13:29:21.000Z",
+  "games": [
+    {
+      "slug": "badminton-score",
+      "title": "羽毛球计分",
+      "url": "badminton-score/",
+      "cover": "badminton-score/cover.jpg",
+      "orientation": "portrait",
+      "publishedAt": "2026-12-18T13:29:21.000Z"
+    }
+  ],
+  "wall": null
+} 
