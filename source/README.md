@@ -3,7 +3,7 @@
 这个目录是「羽毛球计分」v1.0.0 的源码快照。
 
 - [badminton-score/](./badminton-score/) —— 核心：`game.js`（规则 + Canvas UI + 语音）、`test/`（Playwright 测试）、`tools/`（语音素材生成）、`voice/`、`wx-minigame/`（导出的微信小游戏）。
-- [badminton-app/](./badminton-app/) —— Capacitor 9 安卓/iOS 外壳工程，`www/index.html` 是网页版入口。
+- [badminton-app/](./badminton-app/) —— Capacitor 9 安卓/iOS 外壳工程，`www/index.html` 是网页版入口。iOS 工程里原本指向 `node_modules/@capacitor/ios` 的 SPM 符号链接在这个源码快照里省略了；要直接打开 Xcode 工程请用 [下载区的工程 zip](../downloads/badminton-app-project.zip)（里面带 node_modules）。
 
 更详细的说明、规则出处、语音机制和测试方法都写在顶层 [README.md](../README.md) 和 [badminton-score/README.md](./badminton-score/README.md) 里。
 
